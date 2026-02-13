@@ -1,0 +1,46 @@
+{
+  "alunos": [
+    {
+      "id": "1",
+      "nome": "Ana Silva",
+      "email": "ana.silva@email.com",
+      "curso": "Engenharia de Software",
+      "matricula": "2023001"
+    },
+    {
+      "id": "2",
+      "nome": "Bruno Costa",
+      "email": "bruno.costa@email.com",
+      "curso": "Ciência da Computação",
+      "matricula": "2023002"
+    },
+    {
+      "id": "3",
+      "nome": "Carla Mendes",
+      "email": "carla.mendes@email.com",
+      "curso": "Sistemas de Informação",
+      "matricula": "2023003"
+    },
+    {
+      "id": "4",
+      "nome": "Diego Rocha",
+      "email": "diego.rocha@email.com",
+      "curso": "Análise e Desenvolvimento de Sistemas",
+      "matricula": "2023004"
+    },
+    {
+      "id": "5",
+      "nome": "Eduarda Lima",
+      "email": "eduarda.lima@email.com",
+      "curso": "Engenharia da Computação",
+      "matricula": "2023005"
+    },
+    {
+      "id": "b542",
+      "nome": "ana",
+      "email": "ana@gmail.com",
+      "curso": "engenharia da computação",
+      "matricula": "212323"
+    }
+  ]
+}
